@@ -42,7 +42,8 @@ def build_output(text, path):
 
 def main():
     validate_entry(ENTRY)
-    build_output(ENTRY, "/output/entry.txt")
+    size = build_output(ENTRY, "/output/entry.txt")
+    print(f"wrote {size} bytes ({len(ENTRY)} chars) to /output/entry.txt")
 
 
 if __name__ == "__main__":
